@@ -1,16 +1,14 @@
-## Hi there 👋
+## 👋 Hi I'm Surya Gupta 
 
-<!--
-**Suryagithub12/Suryagithub12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# I'm Software Developer passionate about solving real-world problems building impactful and scalable applications.
+----
+##  Tech Stack 
+- 🌐 Frontend: React.js, Vite
+- 🔙 Backend: Node.js, Express, C++ .Java, SpringBoot
+- ☁️ Database: PostgreSQL, MongoDB , MySQL
+- ⚙️ Tools: Git, GitHub, VSCode, Postman, Docker
+  
+----------
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##  Let's Connect
+- 🔗 [LinkedIn](https://www.linkedin.com/in/surya-gupta-3798222a7/)
